@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata below."
+title: "DiffusionRef-IMU: Guide-Anchored Residual Diffusion for Cross-Location Inertial Waveform Reconstruction"
+type: software
+authors:
+  - given-names: "M. M. Golam"
+    family-names: Hafiz
+  - given-names: "Safia Akter"
+    family-names: Simi
+  - given-names: "Md. Rakibul"
+    family-names: Islam
+  - given-names: "M. F."
+    family-names: Mridha
+repository-code: "https://github.com/rafa404/DiffusionRef-IMU"
+license: MIT

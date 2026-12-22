@@ -1,0 +1,3 @@
+protocol,participants,windows,Direct_nrmse,DiffusionRef16_nrmse,relative_reduction_pct
+Original five folds,30,10240,0.0902617214922,0.0875380105093,3.0175703919
+Original folds 0 and 1,12,4096,0.0867893667423,0.0841776503583,3.00925848648

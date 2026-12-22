@@ -1,0 +1,21 @@
+{
+  "protocol": "blind",
+  "steps": 3000,
+  "micro_batch": 128,
+  "accumulate": 2,
+  "max_epochs": 240,
+  "base": 64,
+  "cond_dim": 256,
+  "dropout": 0.05,
+  "lr": 0.0001,
+  "weight_decay": 0.0001,
+  "min_lr_ratio": 0.05,
+  "grad_clip": 1,
+  "ema_decay": 0.9998,
+  "amp": true,
+  "val_every": 250,
+  "checkpoint_every": 250,
+  "select": "seen",
+  "direct_l1": 0.1,
+  "direct_spectral": 0.02
+}

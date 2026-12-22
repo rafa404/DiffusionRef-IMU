@@ -1,0 +1,29 @@
+{
+  "scale_conditions": [
+    "stored",
+    "g-deg-per-second"
+  ],
+  "channels": [
+    "Acc_x",
+    "Acc_y",
+    "Acc_z",
+    "Gyr_x",
+    "Gyr_y",
+    "Gyr_z"
+  ],
+  "grouvel": {
+    "native_rate_hz": 128,
+    "activities": {
+      "Walk": 5
+    }
+  },
+  "saldana": {
+    "native_rate_hz": 50,
+    "activities": {
+      "Walk": 5,
+      "Bike": 9
+    }
+  },
+  "window_seconds": 2,
+  "primary_ddim_steps": 16
+}
